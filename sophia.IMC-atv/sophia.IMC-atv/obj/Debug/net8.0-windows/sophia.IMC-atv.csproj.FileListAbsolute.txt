@@ -1,0 +1,17 @@
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\bin\Debug\net8.0-windows\sophia.IMC-atv.exe
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\bin\Debug\net8.0-windows\sophia.IMC-atv.deps.json
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\bin\Debug\net8.0-windows\sophia.IMC-atv.runtimeconfig.json
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\bin\Debug\net8.0-windows\sophia.IMC-atv.dll
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\bin\Debug\net8.0-windows\sophia.IMC-atv.pdb
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC_atv.Form1.resources
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC_atv.Properties.Resources.resources
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.csproj.GenerateResource.cache
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.GeneratedMSBuildEditorConfig.editorconfig
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.AssemblyInfoInputs.cache
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.AssemblyInfo.cs
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.csproj.CoreCompileInputs.cache
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.dll
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\refint\sophia.IMC-atv.dll
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.pdb
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\sophia.IMC-atv.genruntimeconfig.cache
+D:\sophiapelissari.dds\sophia.IMC-atv\sophia.IMC-atv\obj\Debug\net8.0-windows\ref\sophia.IMC-atv.dll
